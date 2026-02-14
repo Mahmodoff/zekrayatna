@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دخول الذكريات</title>
+<style>
+body { font-family: Arial; background: #fdf0f5; text-align: center; padding: 80px 20px; }
+input { padding: 12px; font-size: 18px; border: 2px solid #d63384; border-radius: 8px; margin-top: 30px; }
+button { background: #d63384; color: white; border: none; padding: 12px 28px; font-size: 18px; border-radius: 8px; margin-top: 20px; cursor: pointer; }
+p { color: #555; }
+</style>
+</head>
+<body>
+<h1>قبل ما ندخل الذكريات 💌</h1>
+<p>اكتبي كلمة السر عشان تفتحي الموقع</p>
+<input type="password" id="pwd" placeholder="اكتبي كلمة السر">
+<br>
+<button onclick="checkPassword()">دخول</button>
+<script>
+function checkPassword(){
+    if(document.getElementById('pwd').value === "بحبك"){
+        window.location.href = "memories.html";
+    } else {
+        alert("كلمة السر غلط 😢");
+    }
+}
+</script>
+</body>
+</html>
